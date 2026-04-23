@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🧠 Guided DSA Practice – AI Interview Prep Tool
 
 An interactive **AI-powered DSA interview preparation platform** designed to enhance problem-solving skills through **guided learning instead of direct answers**.
@@ -136,3 +137,7 @@ Contributions are welcome!
 💻 Focused on building smart learning tools & interview prep systems
 
 ---
+=======
+# Chatbot
+🚀 Built a DSA hint-based chatbot that helps you think, not copy. It explains problems simply and gives timed hints instead of full solutions, encouraging real problem-solving and interview-ready thinking. Designed to learn deeply, not depend on answers. 💡
+>>>>>>> e4fbe59e565fb553edaedcc70c314ef63154ba15
